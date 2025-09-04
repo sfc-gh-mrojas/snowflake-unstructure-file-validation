@@ -1,0 +1,47 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Java Program",
+            "request": "launch",
+            "mainClass": ""
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "TestXML",
+            "request": "launch",
+            "mainClass": "com.mrojas.snowflake.cli.App",
+            "projectName": "unstructured-validator",
+            "args": [
+                "--file-type", "xml",
+                "--input", "books.xml",
+                "--row-tag", "book",
+                "--json-schema-file", "schema.json",
+                "--master", "local[*]"
+            ]
+        },
+        {
+            "type": "java",
+            "name": "TestJSON",
+            "request": "launch",
+            "mainClass": "com.mrojas.snowflake.cli.App",
+            "projectName": "unstructured-validator",
+            "args": [
+                "--file-type", "json",
+                "--input", "books.json",
+                "--json-schema-file", "schema.json",
+                "--master", "local[*]"
+            ]
+        }
+    ]
+}

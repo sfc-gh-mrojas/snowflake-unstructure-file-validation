@@ -1,0 +1,45 @@
+# Maven / Java
+/target/
+/logs/
+*.log
+*.class
+
+# Build outputs
+/out/
+/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code (ignore by default but allow common project files)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Misc
+*.swp
+*.swo
+*.orig
+hs_err_pid*
+
+# Local env
+.env
+.env.*
+
+# Package manager caches
+.mvn/wrapper/maven-wrapper.jar
